@@ -54,3 +54,5 @@ bbd57fb1df6d652bbfe05b6006656fb6256753b1c4bec0fb2a2c2ca011a548e2  Syndicate-11.2
 23e04d85b79fea771154124758bbf83d039ea02ae0fb404b7edd03208261e820  Syndicate-11.25.26-build53.ipa
 471f3c21f85e45f6325c89e14fbd0b339ac87b95f482b4e2abed9491294ca463  Syndicate-0.1.15-macOS-universal.dmg
 f7baf1bba9d115f8be3d077748089946093a02a12fc33c6fcac98e934f7d3ab5  Syndicate-0.1.15-macOS-universal.zip
+1b2994dfe9faca76743dec12b3fc3d50f6c54f10a2caf1e4d1179fa532d3bf77  Syndicate-0.1.16-macOS-universal.dmg
+e8144d87fd65efada6a3b4df326674017bda5a29f8a5a43fe8c2ad3558b76b92  Syndicate-0.1.16-macOS-universal.zip
